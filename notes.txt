@@ -1,0 +1,19 @@
+Please, give the full stack for modern high-load web application
+
+Language:
+Go, Rust, NodeJS, Python
+
+Database:
+PostreSQL, MySQL, MariaDB, MsSQL, OracleDB
+
+Cache:
+Redis, Cassandara, Memcached
+
+Message Broker:
+Kafka, RabbitMQ, NATS, Amazon SQS
+
+Web Framework:
+NextJS, FastAPI, Django, Fastify, Vercel
+
+Observability:
+Prometheus, Grafana, Datalog, NewRelic

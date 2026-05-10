@@ -1,0 +1,12 @@
+[project]
+name = "ai-search-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2.10",
+    "fastembed>=0.8.0",
+    "helix-py>=0.2.31",
+    "pandas>=3.0.2",
+]
