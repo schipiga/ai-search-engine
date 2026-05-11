@@ -17,16 +17,16 @@ V::Info {
 }
 
 E::AdvertTool {
-    src: Tool,
-    dst: Tool,
+    From: Tool,
+    To: Tool,
 }
 
 E::AttendantTool {
-    src: Tool,
-    dst: Tool,
+    From: Tool,
+    To: Tool,
 }
 
 E::ToolInfo {
-    src: Tool,
-    dst: Info,
+    From: Tool,
+    To: Info,
 }

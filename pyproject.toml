@@ -8,5 +8,7 @@ dependencies = [
     "catboost>=1.2.10",
     "fastembed>=0.8.0",
     "helix-py>=0.2.31",
+    "ipdb>=0.13.13",
+    "openai>=2.36.0",
     "pandas>=3.0.2",
 ]
