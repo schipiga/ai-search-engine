@@ -75,25 +75,3 @@ uv run python src/predict_tools.py
   1. NextJS (122000 stars) - MIT
   2. Django (78000 stars) - BSD
 ```
-
-```
-[Language]
-  1. Go (125000 stars) - MIT/BSD-style
-  2. Node.js (105000 stars) - OpenJS Foundation
-
-[Database]
-  1. PostgreSQL (82000 stars) - PostgreSQL License
-  2. Prometheus (55000 stars) - Apache 2.0
-
-[Cache]
-  1. Redis (63000 stars) - RSALv2/SSPL
-  2. Memcached (12000 stars) - Revised BSD
-
-[Message_Broker]
-  1. Apache Kafka (26000 stars) - Apache License 2.0
-  2. RabbitMQ (11000 stars) - Mozilla Public License
-
-[Web_Framework]
-  1. NextJS (122000 stars) - MIT
-  2. Django (78000 stars) - BSD
-```
